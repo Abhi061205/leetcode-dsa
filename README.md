@@ -277,4 +277,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Abhi061205/leetcode-dsa/tree/master/0155-min-stack) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Abhi061205/leetcode-dsa/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
